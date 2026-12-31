@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GitHub Discussions
+    url: https://github.com/zhyr/DocCraft-release/discussions
+    about: 使用问题和想法分享，可以发到 Discussions。
+  - name: 文枢 DocCraft 社区页
+    url: https://haxitag.com/community/doccraft
+    about: 产品说明、安装入口与社区交流。
+  - name: 官方下载
+    url: https://github.com/zhyr/DocCraft-release/releases/latest
+    about: 下载当前 macOS 通用安装包。macOS 12–14.3 请用 1.0.40。

@@ -7,9 +7,9 @@
 | 文件 | 说明 |
 | --- | --- |
 | [doccraft-demo.gif](media/doccraft-demo.gif) | README 用的短循环，截自使用演示第 8–20 秒：打开 PDF 后的真实阅读界面 |
-| [DocCraft-阅粒读伴-使用演示.mp4](https://github.com/zhyr/DocCraft-release/releases/download/media/DocCraft-阅粒读伴-使用演示.mp4) | 81 秒中文使用演示，H.264，真实屏幕录制 |
-| [DocCraft-v10-main-中文.mp4](https://github.com/zhyr/DocCraft-release/releases/download/media/DocCraft-v10-main-中文.mp4) | 约 56 秒中文产品演示 |
-| [DocCraft-v10-main-en.mp4](https://github.com/zhyr/DocCraft-release/releases/download/media/DocCraft-v10-main-en.mp4) | 英文产品演示 |
+| [DocCraft-demo-zh.mp4](https://github.com/zhyr/DocCraft-release/releases/download/media/DocCraft-demo-zh.mp4) | 81 秒中文使用演示，H.264，真实屏幕录制 |
+| [DocCraft-promo-zh.mp4](https://github.com/zhyr/DocCraft-release/releases/download/media/DocCraft-promo-zh.mp4) | 约 56 秒中文产品演示 |
+| [DocCraft-promo-en.mp4](https://github.com/zhyr/DocCraft-release/releases/download/media/DocCraft-promo-en.mp4) | 英文产品演示 |
 | [演示素材发布页](https://github.com/zhyr/DocCraft-release/releases/tag/media) | 上述视频的下载页 |
 
 使用演示成片来自真实运行的 DocCraft，不是重绘界面。录制时的应用版本是 1.0.35。

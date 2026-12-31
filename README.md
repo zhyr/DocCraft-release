@@ -17,7 +17,7 @@ macOS 12、13 以及 14.0 到 14.3 请安装已冻结的 [1.0.40](https://github
 2. 把 `DocCraft.app` 拖进「应用程序」。不要在「下载」文件夹里直接运行。
 3. 第一次打开时，macOS 会做 Gatekeeper 校验，按提示确认即可。
 
-- 演示：[观看使用演示](https://github.com/zhyr/DocCraft-release/releases/download/media/DocCraft-阅粒读伴-使用演示.mp4) · [中文产品演示](https://github.com/zhyr/DocCraft-release/releases/download/media/DocCraft-v10-main-中文.mp4) · [演示素材发布页](https://github.com/zhyr/DocCraft-release/releases/tag/media) · [演示说明](docs/demo.md)
+- 演示：[观看使用演示](https://github.com/zhyr/DocCraft-release/releases/download/media/DocCraft-demo-zh.mp4) · [中文产品演示](https://github.com/zhyr/DocCraft-release/releases/download/media/DocCraft-promo-zh.mp4) · [演示素材发布页](https://github.com/zhyr/DocCraft-release/releases/tag/media) · [演示说明](docs/demo.md)
 
 ![文枢 DocCraft 演示：打开一份 PDF，真实文档、四页、中文正文与表格](docs/media/doccraft-demo.gif)
 
